@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PixelCart | Premium Tech Store</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/products.css" />
+  </head>
+  <body data-page="home">
+    <header class="topbar">
+      <a class="brand" href="index.html">PixelCart</a>
+      <nav class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="products.html">Products</a>
+        <a href="orders.html">Orders</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a href="cart.html" class="cart-link">Cart <span id="cart-count" class="cart-badge">0</span></a>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <p class="eyebrow">New season • Free delivery over ₹5,000</p>
+          <h1>Upgrade your setup with premium gear.</h1>
+          <p>Discover next-gen consoles, accessories, and immersive tech for every gamer and creator.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="products.html">Shop now</a>
+            <a class="btn btn-secondary" href="about.html">Why PixelCart</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h3>Best seller</h3>
+          <p>PlayStation 5 + Pulse headset bundle</p>
+          <strong>Save 10%</strong>
+        </div>
+      </section>
+
+      <section class="features">
+        <div class="feature-card">
+          <h3>Fast Shipping</h3>
+          <p>Same-day dispatch on popular products.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Secure Checkout</h3>
+          <p>Trusted payments with instant confirmation.</p>
+        </div>
+        <div class="feature-card">
+          <h3>24/7 Support</h3>
+          <p>Friendly help whenever you need it.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Featured picks</p>
+            <h2>Trending this week</h2>
+          </div>
+          <a href="products.html" class="link-btn">View all</a>
+        </div>
+        <div id="featured-products" class="product-grid"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span id="current-year"></span> PixelCart. Built with HTML, CSS, and JavaScript.</p>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

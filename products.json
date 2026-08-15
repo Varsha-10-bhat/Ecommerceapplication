@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "PlayStation 5",
+    "category": "Console",
+    "price": 54990,
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1606813907291-d86efa9b94db?auto=format&fit=crop&w=900&q=80",
+    "description": "A powerful next-gen console for blockbuster gaming and lightning-fast load times.",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "name": "Xbox Series X",
+    "category": "Console",
+    "price": 52990,
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?auto=format&fit=crop&w=900&q=80",
+    "description": "Experience 4K gaming, quick resume, and rich ecosystem support.",
+    "featured": true
+  },
+  {
+    "id": 3,
+    "name": "Razer DeathAdder V2",
+    "category": "Peripheral",
+    "price": 6990,
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=900&q=80",
+    "description": "A precise mouse designed for high-speed gameplay and comfort.",
+    "featured": true
+  },
+  {
+    "id": 4,
+    "name": "Meta Quest 3",
+    "category": "VR",
+    "price": 49990,
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1622979135225-d2ba269cf1ac?auto=format&fit=crop&w=900&q=80",
+    "description": "Step into immersive worlds with crisp visuals and easy setup.",
+    "featured": false
+  },
+  {
+    "id": 5,
+    "name": "Nintendo Switch OLED",
+    "category": "Console",
+    "price": 32990,
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=80",
+    "description": "Portable gaming with a vibrant OLED screen and versatile play styles.",
+    "featured": true
+  },
+  {
+    "id": 6,
+    "name": "Logitech G Pro X Keyboard",
+    "category": "Peripheral",
+    "price": 9990,
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=900&q=80",
+    "description": "Mechanical keyboard built for responsive gaming and customizable RGB lighting.",
+    "featured": false
+  },
+  {
+    "id": 7,
+    "name": "Samsung 32-inch Odyssey",
+    "category": "Monitor",
+    "price": 42990,
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
+    "description": "A curved gaming monitor with crisp QHD visuals and ultra-fast refresh.",
+    "featured": false
+  }
+]

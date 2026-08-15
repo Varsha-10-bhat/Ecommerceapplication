@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cart | PixelCart</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/cart.css" />
+  </head>
+  <body data-page="cart">
+    <header class="topbar">
+      <a class="brand" href="index.html">PixelCart</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="orders.html">Orders</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a href="cart.html" class="cart-link">Cart <span id="cart-count" class="cart-badge">0</span></a>
+    </header>
+
+    <main class="page-shell cart-layout">
+      <section id="cart-items" class="cart-items"></section>
+      <aside class="summary-card">
+        <h2>Order summary</h2>
+        <div class="summary-row"><span>Subtotal</span><strong id="cart-subtotal">₹0</strong></div>
+        <div class="summary-row"><span>Shipping</span><strong id="cart-shipping">₹0</strong></div>
+        <div class="summary-row total"><span>Total</span><strong id="cart-total">₹0</strong></div>
+        <a class="btn btn-primary full-width" href="checkout.html">Proceed to checkout</a>
+      </aside>
+    </main>
+
+    <footer>
+      <p>© <span id="current-year"></span> PixelCart</p>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout | PixelCart</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/cart.css" />
+  </head>
+  <body data-page="checkout">
+    <header class="topbar">
+      <a class="brand" href="index.html">PixelCart</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="orders.html">Orders</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a href="cart.html" class="cart-link">Cart <span id="cart-count" class="cart-badge">0</span></a>
+    </header>
+
+    <main class="page-shell checkout-layout">
+      <section class="content-card">
+        <h1>Checkout</h1>
+        <form id="checkout-form" class="form-grid">
+          <input name="customerName" type="text" placeholder="Full name" required />
+          <input name="customerEmail" type="email" placeholder="Email address" required />
+          <input name="customerAddress" type="text" placeholder="Address" required />
+          <input name="customerCity" type="text" placeholder="City" required />
+          <input name="customerPin" type="text" placeholder="PIN code" required />
+          <button class="btn btn-primary" type="submit">Place order</button>
+        </form>
+        <div id="checkout-message" class="success-message"></div>
+      </section>
+      <aside class="summary-card" id="checkout-summary"></aside>
+    </main>
+
+    <footer>
+      <p>© <span id="current-year"></span> PixelCart</p>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

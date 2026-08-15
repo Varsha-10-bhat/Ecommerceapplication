@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Orders | PixelCart</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/cart.css" />
+  </head>
+  <body data-page="orders">
+    <header class="topbar">
+      <a class="brand" href="index.html">PixelCart</a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="orders.html" class="active">Orders</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a href="cart.html" class="cart-link">Cart <span id="cart-count" class="cart-badge">0</span></a>
+    </header>
+
+    <main class="page-shell">
+      <section class="section-heading">
+        <div>
+          <p class="eyebrow">Order history</p>
+          <h1>Your previous orders</h1>
+        </div>
+      </section>
+      <section id="orders-list"></section>
+    </main>
+
+    <footer>
+      <p>© <span id="current-year"></span> PixelCart</p>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
